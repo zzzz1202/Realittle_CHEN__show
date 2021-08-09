@@ -21,8 +21,8 @@ $schema: Slideshow
         图片: https://static.cleword.cn/images/YttgonQ3xRqE_qQMaeRwu.png
         文本: 它也可以有多种用途，配合插图创造生动的教学场景！
         
-    - 图片:
-        https://static.cleword.cn/images/pwmHstoId2BmeQX11GxGw.png
-
+    - 图文:
+        图片: https://static.cleword.cn/images/pwmHstoId2BmeQX11GxGw.png
+        文本: 我要认真看看！
 
     - 调用: 1.目录
