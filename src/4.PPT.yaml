@@ -16,5 +16,13 @@ $schema: Slideshow
     - 图文:
         图片: https://res.pandateacher.com/cfxy-19-2019626204216.png
         文本: 这里还是重点信息，而且它图文并茂
+        
+    - 图文:
+        图片: https://static.cleword.cn/images/YttgonQ3xRqE_qQMaeRwu.png
+        文本: 它也可以有多种用途，比如放连环画~
+        
+    - 图片:
+       https://static.cleword.cn/images/pwmHstoId2BmeQX11GxGw.png
+
 
     - 调用: 1.目录
