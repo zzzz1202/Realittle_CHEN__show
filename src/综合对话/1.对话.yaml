@@ -42,8 +42,7 @@ $schema: Dialog
     - 发言:
         谁: 亮亮
         说:
-        - 首先交代一下人物背景
-
+        - 首先交代一下人物背景 
     - 人物简介:
       链接: https://static-legacy.dingtalk.com/media/lADPBE1XYL7ITsDNA-jNA-g_1000_1000.jpg
       姓名: 吴亮亮
