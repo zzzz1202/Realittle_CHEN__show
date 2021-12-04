@@ -44,9 +44,10 @@ $schema: Dialog
         说:
         - 首先交代一下人物背景 
     - 人物简介:
-      - 链接: 
+      - 链接: https://static-legacy.dingtalk.com/media/lADPBE1XYL7ITsDNA-jNA-g_1000_1000.jpg
         姓名: 吴亮亮
         标题: CTO
+        简介: 风变科技
         详情: 让学习更便捷 让创作更高效无需下载任何多余的工具，在线学习课程，打造沉浸式学习体验，随时随地学习和创作课程。课灵冲浪，了解一下
 
     - 发言:
