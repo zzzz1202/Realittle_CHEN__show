@@ -9,7 +9,7 @@ $schema: Dialog
 
     - 姓名: 小曾
       方向: right
-      地址: https://static-legacy.dingtalk.com/media/lADPBE1XY55CbufNA-jNA90_989_1000.jpg
+      地址: https://static.cleword.cn/uploads/4d6a2cbc/aiPELtVek1IiDt3uXAMlW.webp.png
 
   内容:
     - 发言:
@@ -19,7 +19,7 @@ $schema: Dialog
         - 很高兴跟风变的小伙伴一起来聊聊教育！
         - 我们先玩个游戏，你需要做一个选择
     - 发言:
-        谁: 谢宇恒
+        谁: 小曾
         说:
         - 如果选错了会怎么样？
     - 发言:
@@ -81,7 +81,7 @@ $schema: Dialog
           - 开始吧，朋友!
 
     - 发言:
-        谁: 谢宇恒
+        谁: 小曾
         说:
         - 我是课灵产品的开发者，我也来说说
         - 通过目录，我们来看看都有哪些信息
