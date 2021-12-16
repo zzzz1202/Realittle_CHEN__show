@@ -1,7 +1,7 @@
 {
   "name": "课堂演示项目",
   "description": "主要演示冲浪课堂的多分支教学场景",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
