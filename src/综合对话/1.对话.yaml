@@ -111,23 +111,12 @@ $schema: Dialog
     - 发言:
         谁: 亮亮
         说:
-        - 或者是图片本身的大小，在不超出课堂页面主体的情况下
-
-    - 图片: 
-        地址: https://res.pandateacher.com/cfxy-19-2019626204216.png
-
-    - 发言:
-        谁: 亮亮
-        说:
         - 也可以是在对话中的左还是右
 
     - 图片: 
         地址: https://res.pandateacher.com/cfxy-19-2019626204216.png
         对齐: 居中
-    
-    - 图片: 
-        地址: https://res.pandateacher.com/cfxy-19-2019626204216.png
-        对齐: 居右
+  
 
     - 大纲:
         标题: 媒体
@@ -141,7 +130,7 @@ $schema: Dialog
     # 此处是一段空白录音，需要的话可以自行重新录制
     - 音频:
         姓名: 亮亮
-        路径: https://static.cleword.cn/uploads/cafa5236/Imj0F-5Qgez-k6cDSEBN9.ogg
+        路径: https://res.pandateacher.com/9PL9P1MD1641531978432.wav
 
     - 发言:
         谁: 亮亮
