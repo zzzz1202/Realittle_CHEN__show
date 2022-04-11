@@ -1,0 +1,40 @@
+$schema: Dialog
+
+对话:
+  标题: 对话标题
+
+  人物列表:
+    - 姓名: 小曾  #第一个人物昵称
+      地址: https://static.cleword.cn/uploads/04318d3f/3T78VyHhWRJbk_rkHcjzR.webp.jpeg
+                #图片可以通过上方工具栏的图片功能上传
+    - 姓名: 大乾  #第二个人物昵称
+      方向: right   #定位该人物为右侧弹出
+      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+                  #图片可以通过上方工具栏的图片功能上传
+  
+  内容:
+    - 沙盒:
+        代码: |
+          print('hello forchange')
+        
+    - 发言:
+        谁: 小曾
+        说:
+        - |
+          ```
+          - 沙盒:
+              代码: print('hello forchange')
+          ```
+
+    - 发言:
+        谁: 小曾
+        说: 
+        - 限时限免沙盒功能！还支持沙盒预置代码文件、数据文件（csv）
+
+    - 发言:
+        谁: 小曾
+        说: 
+        - 更多的沙盒特性可以来课灵体验，同时我们默认为 jupyter 沙盒，支持更多更丰富的特性
+    
+
+
