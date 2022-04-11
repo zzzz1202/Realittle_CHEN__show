@@ -40,3 +40,4 @@ $schema: Scene
         简述: |
           #### Python 沙盒
           > 能在网页上直接运行的 Jupyternotebook ，可以分步骤做 Python 教学
+        路径: 7.沙盒
