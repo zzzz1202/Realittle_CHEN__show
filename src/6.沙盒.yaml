@@ -29,7 +29,7 @@ $schema: Dialog
         描述: 点击进入全新的世界
         参数: 
           desktop:
-            云桌面id: dt-UhgLUF6e
+            云桌面id: dt-veHMnQNG
         对话占比: 30
     - 发言:
         谁: 亮亮
