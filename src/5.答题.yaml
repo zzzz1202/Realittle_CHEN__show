@@ -64,7 +64,7 @@ $schema: Dialog
           
     - CourseFinished:    
 
-    - Utterance:
-        name: 亮亮
-        messages:
+    - 发言:
+        谁: 亮亮
+        说:
           - 问卷结束!!!
